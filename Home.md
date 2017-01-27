@@ -27,24 +27,28 @@ Also for MOSFET the gain is
 	      
 2) Filtering Circuit
 Capacitor and Inductor have very special properties. Capacitor has voltage inertia i.e. capacitor will tend to maintain the same voltage across it. Inductor has current inertia i.e. it will tend to maintain same amount of current to flow through it.  
-[https://drishtiwordpressco.files.wordpress.com/2017/01/pic2.png](Fig2 : LC filtering circuit for providing voltage and current inertia.)   
+
+![Fig2 : LC filtering circuit for providing voltage and current inertia.](https://drishtiwordpressco.files.wordpress.com/2017/01/pic2.png)  
   
-          Fig2 : LC filtering circuit for providing voltage and current inertia.
+          Fig2 : LC filtering circuit for providing voltage and current inertia.  
 
 Hence when we apply an LC filtering circuit it gives a voltage as well as current inertia to the circuit(or the load). 
 
 3)Fly back/ Free wheel diode
 Freewheel or Fly back diodes are used across inductive components such as coils to prevent voltage spikes when the power is turned off to the devices.
- ![Fig3 : Free wheel diode to prevent voltage spikes](Fig2 : LC filtering circuit for providing voltage and current inertia.)
+
+![Fig3 : Free wheel diode to prevent voltage spikes](https://drishtiwordpressco.files.wordpress.com/2017/01/pic3.png)  
+
           Fig3 : Free wheel diode to prevent voltage spikes
 
 When power to inductive loads such as coils and inductors is turned off, there is a sharp voltage spike. The direction of this voltage is opposite to the applied voltage in accordance with Lenz’s Law.
 When current flows through the inductor it stores magnetic energy in it. When power is suddenly cut off the current through it decreases and the magnetic field discharges causing a surge in the voltage. A diode is connected in reverse bias with the source voltage which makes the inductor discharge across itself and not causing the voltage surge.
 
 ### Implementation
-Let us see the step wise implementation of the circuit
-1)	Voltage Divider
-![Fig 4 : Voltage Divider Circuit](https://drishtiwordpressco.files.wordpress.com/2017/01/pic4.png) 
+Let us see the step wise implementation of the circuit  
+1)	Voltage Divider  
+![Fig 4 : Voltage Divider Circuit](https://drishtiwordpressco.files.wordpress.com/2017/01/pic4.png)  
+
           Fig 4 : Voltage Divider Circuit
 
 In the above circuit we can get stepped down voltage 
@@ -54,17 +58,20 @@ R1 = R2 .
 Suppose R1 is our load, and we introduce a switch S1. If we flip this switch on and off very quikly(assume that this is possible). If we keep switch in on state for 50% of the time and off it 50% of the times then we will get a 50% average voltage. This method is lossless since all the power is consumed by load only.
   
 ![Fig5 : Lossless Stepping down of DC voltage](https://drishtiwordpressco.files.wordpress.com/2017/01/pic5.png)  
+
           Fig5 : Lossless Stepping down of DC voltage
 
 3) Making output voltage stable 
 Keeping our assumption of flipping the switch very quickly and keeping it on half the time and off the other half. As discussed earlier the capacitor gives voltage inertia, hence to get a constant voltage output we add a capacitor in parallel with load.  
   
-![Fig6 : Voltage stabilization using capacitor](https://drishtiwordpressco.files.wordpress.com/2017/01/pic6.png)  
+![Fig6 : Voltage stabilization using capacitor](https://drishtiwordpressco.files.wordpress.com/2017/01/pic6.png) 
+ 
           Fig6 : Voltage stabilization using capacitor 
 
 4) Increasing current stability of the circuit
   
 ![Fig7 : LC filtering circuit along with free wheel diode](https://drishtiwordpressco.files.wordpress.com/2017/01/pic7.png)   
+
           Fig7 : LC filtering circuit along with free wheel diode  
 
 Considering our current requirement is less than 2A, we take an inductor which has current rating of at least 2A. As the inductor is in series it will decide the current rating of our buck converter.
@@ -74,11 +81,13 @@ Hence after connecting the inductor and capacitor as shown above our circuit wil
 Suppose in the previous figure we keep the switch on all the time then Vout = Vin. (As Vcap  = Vin and VL1 = 0 after some time).
   
 ![Fig 8 ](https://drishtiwordpressco.files.wordpress.com/2017/01/pic8.png)   
+
           Fig8 
 
  Now replace the hypothetical switch with a black box which can vary the voltage Vin from its max value to zero volt. Let us now modify our circuit according to our new hypothetical.  
   
 ![Final Circuit](https://drishtiwordpressco.files.wordpress.com/2017/01/pic9.png)   
+
          Fig9 : Final Circuit
 
 What if we can also vary our output voltage of black box with the help a variac.  
@@ -110,8 +119,10 @@ Total cost was below 100 rupees.
 3)Ned Mohan power electronics  
 4)http://www.electrotechnik.net/2009/09/freewheeling-or-fly-back-diodes-and.html  
 Note : All the figures shown were drawn in SchemeIt :free online schematic drawing tool.  
+
+  
 Have queries mail us at   
-drishti.nitsurat@gmail.com  
+**drishti.nitsurat@gmail.com ** 
 
 
 
