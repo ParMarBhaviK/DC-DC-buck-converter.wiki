@@ -122,7 +122,7 @@ Note : All the figures shown were drawn in SchemeIt :free online schematic drawi
 
   
 Have queries mail us at   
-**drishti.nitsurat@gmail.com ** 
+  drishti.nitsurat@gmail.com 
 
 
 
