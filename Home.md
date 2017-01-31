@@ -116,7 +116,7 @@ Total cost was below 100 rupees.
 ### References
 1)Buck Converter Design Infineon Technologies North America(IFNA) Corp.  
 2)Datasheet of IRFZ44  
-3)Ned Mohan power electronics  
+3)Power Electronics: Converters, Application and Design.
 4)http://www.electrotechnik.net/2009/09/freewheeling-or-fly-back-diodes-and.html  
 Note : All the figures shown were drawn in SchemeIt :free online schematic drawing tool.  
 
